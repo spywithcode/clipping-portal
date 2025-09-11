@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "final",
+    "date": "2025-09-06",
+    "category": "Uncategorized",
+    "description": "Uploaded directly to data folder",
+    "url": "/data/final.pdf"
+  },
+  {
+    "id": 2,
+    "title": "Admit_Card",
+    "date": "2025-09-11",
+    "category": "Uncategorized",
+    "description": "Uploaded directly to data folder",
+    "url": "/data/1757576613168_Admit_Card.pdf"
+  },
+  {
+    "id": 3,
+    "title": "Mr sandeep Shukla (3)",
+    "date": "2025-09-11",
+    "category": "Uncategorized",
+    "description": "Uploaded directly to data folder",
+    "url": "/data/Mr sandeep Shukla (3).pdf"
+  },
+  {
+    "id": 4,
+    "title": "Mr sandeep Shukla (4)",
+    "date": "2025-09-11",
+    "category": "Uncategorized",
+    "description": "Uploaded directly to data folder",
+    "url": "/data/Mr sandeep Shukla (4).pdf"
+  }
+]
